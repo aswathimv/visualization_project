@@ -1,2 +1,2 @@
 # visualization_project
-coloab project on data visialization
+colab project on data visialization
